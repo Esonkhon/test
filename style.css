@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none    ;
+}
+
+
+.container-fluid{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-dark{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(20, 20, 179);
+    color: white;
+}
+
+.header{
+    background-color: rgb(36, 211, 211);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+} 
+
+.header-dark{
+    background-color: rgb(3, 79, 130);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: white;
+}
+
+.footer{
+    background-color: rgb(36, 211, 211);
+    width: 100%;
+    height: 20vh;
+}
+
+.footer-dark{
+    background-color: rgb(3, 79, 130);
+    width: 100%;
+    height: 20vh;
+    color: white;
+}
+
+.button{
+    background-image: url(./icons8-символ-луны-64.png);
+    width: 64px;
+    height: 64px;
+    cursor: pointer;
+}
+
+.button-dark{
+    background-image: url(./icons8-солнце-48.png);
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+}
+
+li{
+    cursor: pointer;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.back{
+    background-color: black;
+    width: 48px;
+    height: 48px;
+    margin-right: 1780px;
+    color: white;
+    font-size: 200%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+@media (max-width: 480px) {
+.container-fluid{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-dark{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(20, 20, 179);
+    color: white;
+}
+
+.header{
+    background-color: rgb(36, 211, 211);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+} 
+
+.header-dark{
+    background-color: rgb(3, 79, 130);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: white;
+}
+
+.footer{
+    background-color: rgb(36, 211, 211);
+    width: 100%;
+    height: 20vh;
+}
+
+.footer-dark{
+    background-color: rgb(3, 79, 130);
+    width: 100%;
+    height: 20vh;
+    color: white;
+}
+
+.button{
+    background-image: url(./icons8-символ-луны-64.png);
+    width: 64px;
+    height: 64px;
+    cursor: pointer;
+}
+
+.button-dark{
+    background-image: url(./icons8-солнце-48.png);
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+}
+
+li{
+    cursor: pointer;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.back{
+    background-color: black;
+    width: 48px;
+    height: 48px;
+    margin-right: 190px;
+    color: white;
+    font-size: 200%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}

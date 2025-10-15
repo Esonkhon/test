@@ -1,0 +1,44 @@
+{
+  "genres": ["Комедия", "Боевик", "Ужасы", "Фантастика", "Драма"],
+  "movies": {
+    "Комедия": [
+      {"title": "Убийцы цветочной луны", "image": "https://avatars.mds.yandex.net/i?id=86aaf20d1d0a7ecad3f0a315ca509f631f5abfa7-5232864-images-thumbs&n=13"},
+      {"title": "1+1", "image": "https://avatars.mds.yandex.net/i?id=8dcb1ef32565d41d52ef6fa40606efc2782067e2-5204758-images-thumbs&n=13"},
+      {"title": "Один дома", "image": "https://avatars.mds.yandex.net/i?id=c072e93fce502c6fc15dd097a2781a7fb2496745-10355051-images-thumbs&n=13"},
+      {"title": "Суперперцы", "image": "https://avatars.mds.yandex.net/i?id=158b4ac013cfee7335657c9d1d9b8c3fa1fc0a6d-5140197-images-thumbs&n=13"},
+      {"title": "Брюс Всемогущий", "image": "https://avatars.mds.yandex.net/i?id=c0c6cf23269237b6f8e53aecffbcd4b001376f13-10023438-images-thumbs&n=13"}
+    ],
+
+    "Боевик": [
+      {"title": "Джон Уик", "image": "https://avatars.mds.yandex.net/i?id=0bb372285d65271905fbc6d89b3eeb9fb24bc3f4-10812190-images-thumbs&n=13"},
+      {"title": "Тёмный рыцарь", "image": "https://avatars.mds.yandex.net/i?id=370ede4166c3fd10f788c3e4936ab2624a8738da-5906571-images-thumbs&n=13"},
+      {"title": "Без компромиссов", "image": "https://avatars.mds.yandex.net/i?id=d0bff49239987cc7e3b74c1186f14c9f1ef29148-4674942-images-thumbs&n=13"},
+      {"title": "Без лица", "image": "https://avatars.mds.yandex.net/i?id=14435fb981b866e7eb9745f2cde638f7bc16eebb-7755611-images-thumbs&n=13"},
+      {"title": "Миссия невыполнима", "image": "https://avatars.mds.yandex.net/i?id=ac11e8d7298b152b99fc446b63524e573e6bfccad3e86201-12869986-images-thumbs&n=13"}
+    ],
+
+    "Ужасы": [
+      {"title": "Заклятие", "image": "https://avatars.mds.yandex.net/i?id=16eef83890e9219550d1d4cf748f5bb52cae5217-4146484-images-thumbs&n=13"},
+      {"title": "Астрал", "image": "https://avatars.mds.yandex.net/i?id=526bc7a59feab07c2fdcdbd2f02f68bde40a745c-16932681-images-thumbs&n=13"},
+      {"title": "Оно", "image": "https://avatars.mds.yandex.net/i?id=61cef33bbab1873f648e6dbde3e60055a4130825-5278228-images-thumbs&n=13"},
+      {"title": "Хэллоуин", "image": "https://avatars.mds.yandex.net/i?id=247d040999bbce7d0a69c55fd4d4da58e8c6cbab6c429e39-8439682-images-thumbs&n=13"},
+      {"title": "Реинкарнация", "image": "https://avatars.mds.yandex.net/i?id=67c3b07ec4ee3650ae880e90fc0ec1867cb75220-5521583-images-thumbs&n=13"}
+    ],
+
+    "Фантастика": [
+      {"title": "Интерстеллар", "image": "https://avatars.mds.yandex.net/i?id=833afcde00532930e1525761c8361e5592dc9638-5232807-images-thumbs&n=13"},
+      {"title": "Начало", "image": "https://avatars.mds.yandex.net/i?id=6f44bd6a2558e3e566a3b54cdda33d08edc2df08-10414162-images-thumbs&n=13"},
+      {"title": "Матрица", "image": "https://avatars.mds.yandex.net/i?id=c1a132e603518777687da198698b893616f54195-5669589-images-thumbs&n=13"},
+      {"title": "Бегущий по лезвию 2049", "image": "https://avatars.mds.yandex.net/i?id=253e622cab1fd8516712967ee1ddefbc-4012652-images-thumbs&n=13"},
+      {"title": "Марсианин", "image": "https://avatars.mds.yandex.net/i?id=ab95b7212807f8446c5f815d38fcd4eef8e92659-4010549-images-thumbs&n=13"}
+    ],
+
+    "Драма": [
+      {"title": "Зелёная миля", "image": "https://avatars.mds.yandex.net/i?id=b5a90544f350eea3f1e32cfb194cb5e1bd385e76-5221753-images-thumbs&n=13"},
+      {"title": "Побег из Шоушенка", "image": "https://avatars.mds.yandex.net/i?id=aa08c745fae5b78d340a146d78c7c19f8908629f-4430278-images-thumbs&n=13"},
+      {"title": "Форрест Гамп", "image": "https://avatars.mds.yandex.net/i?id=97ea11983daa0c7b1ad4dc464688f3df48478f2b-4575475-images-thumbs&n=13"},
+      {"title": "Ла-Ла Ленд", "image": "https://avatars.mds.yandex.net/i?id=a52b56ea8b1aaa1594fc9670318c8dd0-4884234-images-thumbs&n=13"},
+      {"title": "Реквием по мечте", "image": "https://avatars.mds.yandex.net/i?id=4321f70bd2a0ea642bc1e40d98572e2e-4366877-images-thumbs&n=13"}
+    ]
+  }
+}   
